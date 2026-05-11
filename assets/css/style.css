@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  overflow-x: hidden; /* Blokira horizontalni skrol – 100% rešava problem */
+  font-family: "Montserrat", sans-serif;
+  padding-top: 1vh;
+}
+
+
+#logoLink{
+  height:100%; 
+  padding:0 !important;
+}
+
+/* Sticky footer layout */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ==== BOJE ==== */
+.myBlueColor,
+.blueColor {
+  color: #0e80bf !important;
+}
+
+.myBlueBackground {
+  background-color: #0e80bf !important;
+}
+
+#navMenu, .offcanvas-body {
+  background-color: #0e80bf !important;
+}
+
+/* ==== OFFCANVAS ==== */
+.offcanvas-end {
+  width: 50% !important;
+}
+
+#contactBlock {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Efekat na hover */
+#contactBlock:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 4vh rgba(0,0,0,0.2);
+  z-index: 10; /* da ne preseče druge elemente */
+  position: relative;
+}
+
+/* ==== CAROUSEL ==== */
+.carousel-item {
+  height: 92vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Tekst preko slajda */
+.carousel-caption-custom {
+  position: absolute;
+  top: 25%;
+  left: 8%;
+  max-width: 40%;
+  text-align: left;
+  z-index: 5;
+  transform: translateX(0%);
+}
+
+#mapframe{
+  width: 90% !important;
+  height: 50vh;
+}
+
+
+/* Senke */
+.carousel-caption-custom h2 {
+  text-shadow: 0.7vh 0.7vh 0.9vh rgba(0, 0, 0, 0.7);
+}
+.carousel-caption-custom p {
+  font-size: 1.1rem;
+  text-shadow: 0.4vh 0.4vh 0.7vh rgba(0, 0, 0, 0.7);
+}
+
+/* Dugme */
+.carousel-caption-custom .btn {
+  background-color:#0e80bf;
+  box-shadow: 0 0.85vh 1vh rgba(0, 0, 0, 0.6);
+  transition: transform 0.35s ease-in-out, box-shadow 0.35s ease-in-out;
+}
+.carousel-caption-custom .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+/* Pozadine slajdova */
+#homeCarouselSlide1 { background-image: url("../images/controller1.jpg"); }
+#homeCarouselSlide2 { background-image: url("../images/twoAcs.jpg"); }
+#homeCarouselSlide3 { background-image: url("../images/lgac2.jpg"); }
+
+/* ==== STRELICE ==== */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background: none !important;
+}
+
+.carousel-control-prev-icon::before,
+.carousel-control-next-icon::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border-top: 4px solid #fff;
+  border-right: 4px solid #fff;
+}
+
+.carousel-control-prev-icon::before { transform: rotate(-135deg); }
+.carousel-control-next-icon::before { transform: rotate(45deg); }
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 6%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.9;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 1;
+}
+
+.custom-arrow {
+  width: 45px;
+  height: 45px;
+  filter: drop-shadow(0 0 6px rgba(0, 0, 0, 0.7));
+}
+
+
+/* UNDER NAV MENU */
+#underNavMenu {
+  background-color: #0e80bf;
+  height: 8vh;
+  min-width: 40vh;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 15% 100%);
+  margin-bottom: 0 !important;
+}
+
+#secondaryMenu{
+  margin-bottom: 0 !important;
+}
+
+#heroCarousel{
+  margin-top: 0 !important;
+  padding-top:0 !important;
+}
+
+#secondaryMenu a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 0.4rem 0.5rem;
+}
+
+#secondaryMenu .container-fluid {
+  justify-content: flex-end;
+}
+
+
+
+/* Ostalo */
+.discount-badge {
+  background-color: #dc3545;
+  color: #fff;
+  padding: 3px 8px;
+  font-size: 0.80rem;
+  font-weight: bold;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 3px rgba(0,0,0,0.3);
+}
+
+
+.contactFooter {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contactFooter:hover {
+  transform: scale(1.2); 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+#footerTableID tr {
+  border-bottom: 1px solid #dee2e6; /* ista boja kao Bootstrap */
+}
+
+#footerTableID tr:last-child {
+  border-bottom: none !important;
+}
+
+.picAboutUs{
+  width:50vh;
+}
+
+@media (max-width: 576px) {
+    .text-justify-sm {
+      text-align: justify !important;
+    }
+    
+    #logoWebsite{
+      width:65%;
+      height: 65%;
+    }
+}
+
+/* === KLJUČNO ZA SKIDANJE SKROLA NA MOBILU === */
+@media (max-width: 600px) {
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 40px;       /* smanjena klik zona */
+    }
+
+    .carousel-control-prev {
+        left: 5px;         /* uvuci unutra */
+    }
+
+    .carousel-control-next {
+        right: 5px;        /* uvuci unutra */
+    }
+}
+
+@media (max-width: 768px){
+  .sectionBlock{
+    width: 90% !important;
+  }
+}
+
+@media (max-width: 992px) {
+  .carousel-caption-custom {
+    top: 18%;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 70%;
+    text-align: center;
+  }
+}
+
+
+
+
+
+

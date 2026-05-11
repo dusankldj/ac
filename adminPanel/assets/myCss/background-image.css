@@ -1,0 +1,72 @@
+body{
+    background-image: url("../background-image/background.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.submitButton{
+    background-color: #0e80bf !important;
+    color: #fff;
+}
+
+#txtName, #txtPass{
+    font-style: italic;
+}
+
+@media (max-width:992px) and (min-width:0px) {
+    #cont{
+        width:75% !important;
+    }
+}
+
+@media (max-width:505px){
+    #backArrowCode{
+      top:-22% !important;
+    }
+}
+
+
+/*animacija kada se klikne na forgot password*/
+@keyframes fadeUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+}
+
+/* Klasa za pojavljivanje forme nadole */
+@keyframes fadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Kada se doda .fade-up ili .fade-down */
+.fade-up {
+  animation: fadeUp 0.4s ease forwards;
+}
+
+.fade-down {
+  animation: fadeDown 0.4s ease forwards;
+}
+
+/* sprečimo "skok" kad se forma sakrije */
+#adminLogIn, #forgotForm {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+#backArrow, #backArrowCode{
+  cursor:pointer; 
+  font-size:1.3rem;
+  top:-30%;
+}
+

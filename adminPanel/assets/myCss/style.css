@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  font-family: "Montserrat", sans-serif;
+}
+
+#adminNav{
+  background-color: #0e80bf !important;
+}
+
+.offcanvas-end {
+  width: 50% !important; 
+}  
+
+@media(max-width:576px){
+  .offcanvas-end {
+    width: 75% !important; 
+  }
+  
+}
+/*ne radi mi sass!*/
+#offcanvasNavbar{
+  background-color: #0e80bf !important;
+}
+
+#adminPanelFooter, #changePassSubmit, #updateAdminDataButton{
+  background-color: #0e80bf;
+}
+
+@media(min-width:576px){
+  #updateAdminDataButton{
+    width:30% !important;
+  }
+}
+
+.sectionBlockAccSettings {
+  width: 92.5%;          
+  margin: 0 auto;      
+  border-width: 1.5px !important;
+  border-color: #ccc !important; 
+  border-radius: 0.5rem; 
+}
+
+.collapseMenu{
+  width:92.5% !important;
+}
+
+.collapseBlock{
+  background-color: #0e80bf !important;
+}
+
+.tableHeader th{
+  background-color: #0e80bf !important;
+  color: #fff !important;
+}
+
+.myBlueColor{
+  color: #0e80bf !important;
+}
+
+.blueBackground{
+  background-color: #0e80bf !important;
+}
+
+@media (max-width:768px){
+  .sectionBlock{
+    width: 90% !important;
+  }
+
+  #logoPhoto{
+    width:50% !important;
+  }
+}
+
+.myBorderBottom{
+  border-bottom: 1.5px solid #0e80bf !important;
+}
+
+.more-text{
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+

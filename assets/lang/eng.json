@@ -1,0 +1,91 @@
+{
+    "navMenuItems":[
+        {"title":"Home", "path":"/vezbanje/project/index.php?page=home"},
+        {"title":"Price list", "path":"/vezbanje/project/index.php?page=prices"},
+        {"title":"FAQ", "path":"/vezbanje/project/index.php?page=faq"},
+        {"title":"About us", "path":"/vezbanje/project/index.php?page=about"},
+        {"title":"Contact us", "path":"/vezbanje/project/index.php?page=contact"}
+    ],
+    "icon":{
+        "title":"English",
+        "html": "<svg class=\"mx-1\" xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><rect x=\"1\" y=\"4\" width=\"30\" height=\"24\" rx=\"4\" ry=\"4\" fill=\"#071b65\"></rect><path d=\"M5.101,4h-.101c-1.981,0-3.615,1.444-3.933,3.334L26.899,28h.101c1.981,0,3.615-1.444,3.933-3.334L5.101,4Z\" fill=\"#fff\"></path><path d=\"M22.25,19h-2.5l9.934,7.947c.387-.353,.704-.777,.929-1.257l-8.363-6.691Z\" fill=\"#b92932\"> </path><path d=\"M1.387,6.309l8.363,6.691h2.5L2.316,5.053c-.387,.353-.704,.777-.929,1.257Z\" fill=\"#b92932\"></path><path d=\"M5,28h.101L30.933,7.334c-.318-1.891-1.952-3.334-3.933-3.334h-.101L1.067,24.666c.318,1.891,1.952,3.334,3.933,3.334Z\" fill=\"#fff\"></path><rect x=\"13\" y=\"4\" width=\"6\" height=\"24\" fill=\"#fff\"></rect><rect x=\"1\" y=\"13\" width=\"30\" height=\"6\" fill=\"#fff\"></rect><rect x=\"14\" y=\"4\" width=\"4\" height=\"24\" fill=\"#b92932\"></rect><rect x=\"14\" y=\"1\" width=\"4\" height=\"30\" transform=\"translate(32) rotate(90)\" fill=\"#b92932\"></rect><path d=\"M28.222,4.21l-9.222,7.376v1.414h.75l9.943-7.94c-.419-.384-.918-.671-1.471-.85Z\" fill=\"#b92932\"></path><path d=\"M2.328,26.957c.414,.374,.904,.656,1.447,.832l9.225-7.38v-1.408h-.75L2.328,26.957Z\" fill=\"#b92932\"></path><path d=\"M27,4H5c-2.209,0-4,1.791-4,4V24c0,2.209,1.791,4,4,4H27c2.209,0,4-1.791,4-4V8c0-2.209-1.791-4-4-4Zm3,20c0,1.654-1.346,3-3,3H5c-1.654,0-3-1.346-3-3V8c0-1.654,1.346-3,3-3H27c1.654,0,3,1.346,3,3V24Z\" opacity=\".15\"></path><path d=\"M27,5H5c-1.657,0-3,1.343-3,3v1c0-1.657,1.343-3,3-3H27c1.657,0,3,1.343,3,3v-1c0-1.657-1.343-3-3-3Z\" fill=\"#fff\" opacity=\".2\"></path></svg>"
+    },
+    "navMenuTitle":"Menu",
+    "underNavMenu":[
+        {"title":"Call us", "path":"tel:", "iconClass":"fa-solid fa-phone fa-lg me-2", "linkID":"phoneUnderNav"},
+        {"title":"Email", "path":"https://localhost/vezbanje/project/index.php?page=faq#askQuestionForm", "iconClass":"fa-solid fa-envelope fa-lg me-2"}
+    ],
+    "carousel-item":[
+        {"title":"Reliable air conditioning service in the Belgrade area", "description":"We perform all types of cooling device services throughout the entire municipality of Belgrade", "path":"/vezbanje/project/index.php?page=prices", "linkTitle":"Find out more"},
+        {"title":"Quality service", "description":"We are characterized by the high quality of all our services and a guarantee for them. Fast and efficient service, detailed service and cleaning, maintenance for longevity, and client consulting", "path":"/vezbanje/project/index.php?page=faq", "linkTitle":"Find out more"},
+        {"title":"Positive client experiences", "description":"We are known for our kindness, good reviews, and frequent recommendations from our clients", "path":"/vezbanje/project/index.php?page=about", "linkTitle":"Find out more"}
+    ],
+    "trackContact":[
+        {"header":"Call us"},
+        {"linkHref":"tel:", "linkClass":"link-light text-decoration-none", "linkID":"emailHrefTrack"},
+        {"linkHref":"tel:","linkID":"phoneHrefTrack", "iconClass":"fas fa-phone fa-lg mx-2"},
+        {"linkHref":"https://wa.me/", "linkID":"whatsAppHrefTrack", "iconClass":"fa fa-whatsapp fa-lg mx-2"},
+        {"linkHref":"viber://chat?number=", "linkID":"viberHrefTrack", "iconClass":"fab fa-viber fa-lg mx-2"}
+    ],
+    "pricesTitle":"Price list of services",
+    "noItemsPriceList":"Currently no items",
+    "pricesPageNote":"*Prices are up to date",
+    "footer":[
+        {"aboutCompany":"About us", 
+        "textField":"Founded with the aim of transferring our experience to you, to contribute to your home in the best possible way. We are a reliable and experienced air conditioning service for the Belgrade area", 
+        "tin":"TIN:", "tinId":"tinValue",
+        "registry":"Registry:", "registryId":"registryValue",
+        "iconInstaLink":"https://www.instagram.com/", "iconInstaClass":"fa fa-instagram fa-lg",
+        "iconFBLink":"https://www.facebook.com/", "iconFBClass":"fa fa-facebook-square fa-lg"},
+        {"contactTitle":"Contact us"},
+        {"contactIconClass":"fas fa-envelope fa-lg", "titleID":"mail", "linkContact":"https://localhost/vezbanje/project/index.php?page=faq#askQuestionForm", "id":"mailHref"},
+        {"contactIconClass":"fas fa-phone fa-lg", "titleID":"phone", "linkContact":"tel:", "id":"phoneHref"},
+        {"contactIconClass":"fa fa-whatsapp fa-lg", "title":"WhatsApp", "linkContact":"https://wa.me/", "id":"whatsAppHref"},
+        {"contactIconClass":"fab fa-viber fa-lg", "title":"Viber", "linkContact":"viber://chat?number=", "id":"viberHref"},
+        {"openingHourTitle":"Working hours", "tableID":"footerTableID"},
+        {"idFooterTrack":"footerTrack"}
+    ],
+    "faqSection":{
+        "title":"Frequently asked questions"
+    },
+    "askQuestionForm":[
+        {"header":"Ask question"},
+        {"label":"Your name", "divClass":"col-12 col-md-6", "inputType":"text", "inputID":"questionName"},
+        {"label":"Your surname", "divClass":"col-12 col-md-6", "inputType":"text", "inputID":"questionSurame"},
+        {"label":"Your phone", "divClass":"col-12 col-md-6", "inputType":"text", "inputID":"questionPhone"},
+        {"label":"Your email", "divClass":"col-12 col-md-6", "inputType":"email", "inputID":"questionEmail"},
+        {"labelQuestion":"Question", "divClass":"col-12", "rows":"7","inputID":"question"},
+        {"buttonSend":"Submit", "buttonID":"sendQuestion"}
+    ],
+    "sendQuestionErrors":{
+        "errorUknwown":"Uknown error",
+        "errorNameInput":"Wrong form of name/surname input",
+        "errorPhone":"Phone number must starts with + and contains between 8 and 12 digits(example: +381646823504)",
+        "errorMail":"Wrong form of email adress input",
+        "errorQuestion":"Your question must starts with uppercase and contains minimum 5 characters",
+        "messageSuccess":"Thank you for sending, we'll respons as soon as we can!"
+    },
+    "aboutUs":[
+        {"header":"About us"},
+        {"paragraph":"We were founded with the goal of sharing our many years of experience with you and contributing to the comfort of your home in the best possible way. We are a reliable and experienced air conditioning service company serving the Belgrade area, committed to quality, precision, and professionalism in every job we undertake."},
+        {"paragraph":"We provide all types of air conditioning services and repairs – from regular maintenance and cleaning, through fault diagnostics, to complete repairs of cooling systems. Our team consists of trained and licensed technicians with extensive experience working with all types and models of air conditioners. We use modern equipment, original parts, and the latest service techniques to ensure the long lifespan of your device and maximum energy efficiency."},
+        {"paragraph":"Our goal is to provide every client with reliable, fast, and high-quality service. Our recommendations and satisfied customers testify that we perform our work responsibly and diligently. Whether it is an urgent intervention, routine maintenance, or professional advice – you can always count on us."},
+        {"imageAlt":"ac_master", "imageSrc":"http://localhost/vezbanje/project/assets/images/servicing.jpg"},
+        {"imageHomeAlt":"service_master", "imageHomeSrc":"http://localhost/vezbanje/project/assets/images/servicing2.jpg"},
+        {"buttonReadMore":"Find out more", "link":"/vezbanje/project/index.php?page=about"}
+    ],
+    "servicesCategoriesHomePage":[
+        {"header":"Our services"},
+        {"button":"Find out more", "link":"/vezbanje/project/index.php?page=prices"}
+    ],
+    "contactPage":[
+        {"header":"Contact"},
+        {"paragraph":"Dear customers, our company specializing in air conditioning service and installation is always ready to answer your questions. If you have any doubts regarding maintenance, repairs, installation, or any topic we cover, feel free to contact us."},
+        {"paragraph":"Our expert team is here to provide advice and recommendations tailored to your needs. You can call us, send an email, fill out the contact form on our website, or reach us via WhatsApp or Viber."},
+        {"linkTitle":"Email:", "linkHref":"https://localhost/vezbanje/project/index.php?page=faq#askQuestionForm"},
+        {"linkTitle":"Phone:", "linkHref":"tel:", "linkID":"phoneContactID"},
+        {"linkTitle":"WhatsApp:", "linkHref":"https://wa.me/", "linkID":"WAContactID"},
+        {"linkTitle":"Viber:", "linkHref":"viber://chat?number=", "linkID":"viberContactID"},
+        {"imageAlt":"contact_photo", "imageSrc":"http://localhost/vezbanje/project/assets/images/call2.jpg"}
+    ]
+}

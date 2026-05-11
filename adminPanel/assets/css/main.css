@@ -1,0 +1,18 @@
+#adminNav {
+  background-color: #0e80bf !important;
+}
+
+.offcanvas-end {
+  width: 50% !important;
+}
+
+@media (max-width: 576px) {
+  .offcanvas-end {
+    width: 75% !important;
+  }
+}
+#u1 {
+  color: #0e80bf !important;
+}
+
+/*# sourceMappingURL=main.css.map */
